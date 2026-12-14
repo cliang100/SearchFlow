@@ -24,7 +24,6 @@ body {
     align-items: center;
 }
 
-/* --- HERO STATE --- */
 #hero {
     display: flex;
     flex-direction: column;
@@ -62,7 +61,6 @@ body {
     margin-bottom: 0.75rem;
 }
 
-/* --- SEARCH BOX --- */
 .search-wrap {
     position: relative;
     width: min(640px, 90vw);
@@ -99,7 +97,6 @@ body {
     padding: 0.25rem;
 }
 
-/* --- AUTOCOMPLETE --- */
 #autocomplete {
     position: absolute;
     top: calc(100% + 4px);
@@ -127,7 +124,6 @@ body {
     color: var(--accent);
 }
 
-/* --- RESULTS --- */
 #results-section {
     width: min(740px, 92vw);
     padding: 2rem 0 4rem;
@@ -184,7 +180,6 @@ body {
     margin-top: 0.4rem;
 }
 
-/* --- EMPTY / ERROR --- */
 #status {
     font-size: 0.875rem;
     color: var(--muted);
@@ -195,7 +190,6 @@ body {
 
 #status.visible { display: block; }
 
-/* --- ADMIN BAR --- */
 #admin-bar {
     position: fixed;
     bottom: 1rem;
